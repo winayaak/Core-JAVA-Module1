@@ -1,0 +1,9 @@
+secure:because no explicit pointer only implicit
+simple:java syntax is simple,based on c++;
+portable :java is portable due to .class file;
+architectural neutral:java is platform indePendent due to .class file
+robust:java is robust due to exception handling
+OOP:apie-abstrCTION POLYMORPHISM INHERITANCE ENCAPSULATION
+INTERPRETED:DUE TO .CLASS FILE
+DISTRINBUTED:DUE TO FRAMEWORK LIKE EJB AND CAN MAKE DISTRIBUTED APP
+MULTI THREAD:JAVA HAS FEATURES LIKE MULTITHREADING 
